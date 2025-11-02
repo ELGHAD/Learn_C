@@ -1,0 +1,21 @@
+#include<stdio.h>
+main()
+{
+	int T[10],N,i,j,A;
+	printf("N");
+	scanf("%d",&N);
+	for(i=0;i<N;i++){
+		printf("T[%d]",i+1);
+		scanf("%d",&T[i]);
+	}
+	for(i=0;i<N;i++){
+		for(j=i;j<N;j++){
+			A=T[i];
+			T[i]=T[j];
+			T[j]=A;
+		}
+	}
+	for(i=0;i<N;i++){
+		printf("%d",T[i]);
+	}
+}
